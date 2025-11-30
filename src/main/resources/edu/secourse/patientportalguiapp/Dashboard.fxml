@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<VBox alignment="CENTER" prefHeight="660.0" prefWidth="640.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.secourse.patientportalguiapp.HelloController">
+<VBox alignment="CENTER" prefHeight="660.0" prefWidth="640.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.secourse.patientportalguiapp.DashboardController">
    <children>
       <GridPane prefHeight="723.0" prefWidth="686.0">
         <columnConstraints>

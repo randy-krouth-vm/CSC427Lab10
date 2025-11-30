@@ -38,7 +38,7 @@
             </Label>
             <ComboBox fx:id="Patient" prefHeight="40.0" prefWidth="200.0" promptText="Select Patient" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="3" />
             <ComboBox fx:id="Doctor" prefHeight="40.0" prefWidth="200.0" promptText="Select Doctor" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="4" />
-            <Label fx:id="Notification" text="..." textFill="#000dff" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2">
+            <Label fx:id="Notification" text="..." textAlignment="CENTER" textFill="#000dff" wrapText="true" GridPane.columnIndex="1" GridPane.halignment="CENTER" GridPane.rowIndex="2">
                <font>
                   <Font size="16.0" />
                </font>
